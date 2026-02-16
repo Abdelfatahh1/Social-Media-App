@@ -1,0 +1,58 @@
+body {
+  background-color: rgb(248 249 250);
+}
+nav {
+  min-height: 80px !important;
+}
+.navbar .container span {
+  cursor: pointer;
+}
+nav .user img {
+  width: 30px;
+  height: 30px;
+}
+
+.card:hover {
+  cursor: pointer;
+}
+.post-view .container .card .comments .comment .body {
+  width: fit-content;
+  background-color: #cfcfcf;
+}
+.posts .container .post {
+  position: relative;
+}
+.container .edit-btn {
+  position: absolute !important;
+  right: 15px;
+  top: 5px;
+  z-index: 5;
+}
+.container .delete-btn {
+  position: absolute !important;
+  right: 70px;
+  top: 5px;
+  z-index: 5;
+}
+
+.loading {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999999;
+}
+.loader {
+  width: 50px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(farthest-side, #f03355 95%, #0000) 50% 1px/12px
+      12px no-repeat,
+    radial-gradient(farthest-side, #0000 calc(100% - 14px), #ccc 0);
+  animation: l9 2s infinite linear;
+}
+@keyframes l9 {
+  to {
+    transform: rotate(1turn);
+  }
+}
